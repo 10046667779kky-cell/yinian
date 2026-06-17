@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>高保真 App 还原</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="rail">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <strong>高保真</strong>
+            <span>宠物陪伴流程</span>
+          </div>
+        </div>
+        <nav id="screenList" class="screen-list" aria-label="页面列表"></nav>
+      </aside>
+
+      <section class="stage">
+        <header class="stage-top">
+          <div>
+            <p id="flowName">首次唤醒</p>
+            <h1 id="screenTitle">长按电源键唤醒</h1>
+          </div>
+          <div class="stage-actions">
+            <button id="prevBtn" type="button" aria-label="上一页">‹</button>
+            <button id="nextBtn" type="button" aria-label="下一页">›</button>
+          </div>
+        </header>
+
+        <div class="phone-wrap">
+          <article class="phone">
+            <div class="status-bar">
+              <span>9:30</span>
+              <span class="signal"></span>
+            </div>
+            <div id="screen" class="screen"></div>
+            <div class="home-indicator"></div>
+          </article>
+        </div>
+
+        <footer id="timeline" class="timeline"></footer>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
